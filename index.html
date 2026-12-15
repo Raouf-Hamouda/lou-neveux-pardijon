@@ -209,7 +209,7 @@ function render(){
   else{document.body.classList.remove("open");if(!same){under=[p,n];fill(p,n);stamp=L;scrollTo(0,0)}}
   back=location.hash||"#/"}
  const cp=p==="w"?(under[0]||"artwork"):p,cn=cp==="artwork"?(p==="w"?under[1]:n)||"":"";
- if($(".side").dataset.l!==L){$(".side").dataset.l=L;$(".side").innerHTML=`<div class="links">lou.pardijon@gmail.com<br>+33 7 81 25 89 98<button id="pf">${t.pf}<span hidden id="pfm"> — ${t.soon}</span></button><a href="https://www.instagram.com/louneveuxpardijon/" target="_blank" rel="noopener">Instagram</a></div>`+tools()}
+ if($(".side").dataset.l!==L){$(".side").dataset.l=L;$(".side").innerHTML=`<div class="links">lou.pardijon@gmail.com<br>+33 7 81 25 89 98${D.pdf?`<a href="${D.pdf}" target="_blank" rel="noopener">${t.pf}</a>`:""}<a href="https://www.instagram.com/louneveuxpardijon/" target="_blank" rel="noopener">Instagram</a></div>`+tools()}
  draw();NAV=[cp,cn];nav();
 }
 addEventListener("hashchange",render);addEventListener("resize",()=>document.documentElement.style.setProperty("--hh",$("header").offsetHeight+"px"));
